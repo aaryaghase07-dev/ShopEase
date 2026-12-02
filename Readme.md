@@ -1,7 +1,19 @@
 # 🛍️ ShopEase – E-commerce Website
 
 ShopEase is a dynamic e-commerce website developed using HTML, CSS, JavaScript, Node.js, Express.js, and EJS. It allows users to browse products, manage their shopping cart, place orders, and manage their accounts.
+## 📸 Screenshots
 
+### Home Page
+![Home Page](public/images/home.png)
+
+### Products Page
+![Products Page](public/images/products.png)
+
+### Shopping Cart
+![Shopping Cart](public/images/cart.png)
+
+### Login Page
+![Login Page](public/images/login.png)
 ## 🚀 Features
 
 - User Signup and Login
