@@ -102,5 +102,5 @@ This project currently uses:
 **Note:** This is a beginner-level learning project. Authentication and Local Storage are not suitable for production use.
 
 ## 👩‍💻 Author
-AARYA GHASE
+AARYA GHASE<br>
 Developed as a personal learning project to practice frontend development and backend fundamentals.
