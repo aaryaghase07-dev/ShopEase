@@ -7,7 +7,7 @@ ShopEase is a dynamic e-commerce website developed using HTML, CSS, JavaScript, 
 ![Home Page](public/images/home.png)
 
 ### Products Page
-![Products Page](public/images/products.png)
+![Products Page](public/images/product.png)
 
 ### Shopping Cart
 ![Shopping Cart](public/images/cart.png)
