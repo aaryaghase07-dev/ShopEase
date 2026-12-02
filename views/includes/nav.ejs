@@ -1,0 +1,51 @@
+
+
+<nav class="navbar">
+    <div class="logo">ShopEase</div>
+
+    <!-- Hamburger menu checkbox -->
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-icon">
+        ☰
+    </label>
+
+    <div class="nav-menu">
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/#products">Products</a></li>
+            <li><a href="/my-order">My Orders</a></li>
+            
+        </ul>
+
+        <div class="nav-icons">
+    <a href="/login" id="login-link">Login</a>
+    <a href="/signup" id="signup-link">Sign Up</a>
+    <a href="/cart">Cart 🛒</a>
+    <a href="#" id="logout-link" style="display:none;">Logout</a>
+</div>
+    </div>
+</nav>
+
+<script>
+    let loggedInUser = localStorage.getItem("loggedInUser");
+
+    let loginLink = document.querySelector("#login-link");
+    let signupLink = document.querySelector("#signup-link");
+    let logoutLink = document.querySelector("#logout-link");
+
+    if (loggedInUser) {
+        loginLink.style.display = "none";
+        signupLink.style.display = "none";
+        logoutLink.style.display = "inline-block";
+    }
+
+    logoutLink.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        localStorage.removeItem("loggedInUser");
+
+        window.location.href = "/";
+    });
+</script>
+

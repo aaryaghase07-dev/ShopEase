@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 1499,
+    "image": "🎧"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 2499,
+    "image": "⌚"
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 1999,
+    "image": "👟"
+  },
+  {
+    "id": 4,
+    "name": "Travel Backpack",
+    "price": 999,
+    "image": "🎒"
+  }
+]

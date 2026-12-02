@@ -1,0 +1,54 @@
+<!-- head -->
+<%- include("includes/head.ejs") %>
+
+
+
+<body>
+<%- include("includes/nav.ejs") %>
+
+
+     <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <h1>Discover Your Style</h1>
+
+            <p>
+                Find the best products at amazing prices.
+                Shop your favourite products today!
+            </p>
+
+            <a href="/#products" class="shop-btn">
+                Shop Now
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+
+        <div class="product-container">
+    <% products.forEach((product) => { %>
+
+        <div class="product-card">
+            <div class="product-img">
+                <%= product.image %>
+            </div>
+
+            <h3><%= product.name %></h3>
+            <p>₹<%= product.price %></p>
+
+            <a href="/products/<%= product.id %>">
+    <button>View Product</button>
+</a>
+        </div>
+
+    <% }) %>
+</div>
+
+    </section>
+    
+<%- include("includes/footer.ejs") %>
+</body>
+</html>
